@@ -1,0 +1,12 @@
+[
+  {"question": "How many unused annual leave days can I carry forward?", "file": "employee_handbook.md", "answer_contains": "5 unused days"},
+  {"question": "When do carried-forward leave days expire?", "file": "employee_handbook.md", "answer_contains": "31 March"},
+  {"question": "How many paid sick days do employees get each year?", "file": "employee_handbook.md", "answer_contains": "12 days"},
+  {"question": "When do I need a medical certificate?", "file": "employee_handbook.md", "answer_contains": "medical certificate"},
+  {"question": "How many days a week can I work from home?", "file": "employee_handbook.md", "answer_contains": "2 days per week"},
+  {"question": "What does VPN error 809 mean?", "file": "it_troubleshooting_guide.md", "answer_contains": "809"},
+  {"question": "How often do I have to change my password?", "file": "it_troubleshooting_guide.md", "answer_contains": "90 days"},
+  {"question": "What is the IT helpdesk extension?", "file": "it_troubleshooting_guide.md", "answer_contains": "4400"},
+  {"question": "How quickly must a security incident be reported?", "file": "security_policy.md", "answer_contains": "within 1 hour"},
+  {"question": "Do laptops need disk encryption?", "file": "security_policy.md", "answer_contains": "full-disk encryption"}
+]
